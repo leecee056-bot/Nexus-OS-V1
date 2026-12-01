@@ -259,12 +259,12 @@ export default function DownloadPage() {
             generate a site in chat, see it beside the conversation, and edit
             sections without leaving the app. Needs{" "}
             <a href="https://ollama.com/download">Ollama</a> on the same machine.
-            Windows and macOS installers come from{" "}
-            <a href={TRI_CASS_OS_CHAPFOLD_REPO_URL}>
-              Tri-Cass-Ai-Chapfold-merger
-            </a>
-            ; asset URLs below are ready for the first published{" "}
-            <code className="mono">v{TRI_CASS_OS_CHAPFOLD_VERSION}</code> release.
+            Windows and macOS installers are hosted publicly on this site&apos;s{" "}
+            <a href={TRI_CASS_OS_CHAPFOLD_RELEASE_PAGE}>
+              Nexus GitHub Release
+            </a>{" "}
+            (<code className="mono">tri-cass-os-chapfold-v{TRI_CASS_OS_CHAPFOLD_VERSION}</code>
+            ), same pattern as Companion.
           </p>
           <div className="cta-row" style={{ marginTop: "0.85rem" }}>
             <a className="btn" href={TRI_CASS_OS_CHAPFOLD_WINDOWS_URL}>
