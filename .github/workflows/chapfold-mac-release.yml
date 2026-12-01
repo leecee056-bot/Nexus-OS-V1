@@ -1,0 +1,49 @@
+name: Chapfold Mac installers
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'chapfold-mac-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download merger source tarball from this release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/src && cd /tmp/src
+          # Prefer asset on Nexus release; fallback URL can be updated
+          gh release download tri-cass-os-chapfold-v0.2.0 -R leecee056-bot/Nexus-OS-V1 -p 'Tri-Cass-Ai-Chapfold-merger-src.tgz' --clobber
+          tar -xzf Tri-Cass-Ai-Chapfold-merger-src.tgz
+          echo "SRC_DIR=$(pwd)/Tri-Cass-Ai-Chapfold-merger" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install and pack Mac
+        working-directory: ${{ env.SRC_DIR }}
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          set -euo pipefail
+          npm ci
+          npm run typecheck
+          npm run pack:mac
+          ls -lah release/
+      - name: Upload DMGs to Nexus public release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh release upload tri-cass-os-chapfold-v0.2.0 \
+            "$SRC_DIR"/release/Tri-Cass-OS-Chapfold-0.2.0-mac-arm64.dmg \
+            "$SRC_DIR"/release/Tri-Cass-OS-Chapfold-0.2.0-mac-x64.dmg \
+            -R leecee056-bot/Nexus-OS-V1 --clobber
