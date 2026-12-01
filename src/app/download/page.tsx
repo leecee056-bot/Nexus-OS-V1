@@ -22,11 +22,13 @@ import {
   DESK_RELEASES_LATEST,
   DESK_REPO_URL,
   DESK_VERSION,
-  TRI_CASS_OS_CHAPFOLD_MAC_URL,
+  TRI_CASS_OS_CHAPFOLD_MAC_ARM64_URL,
+  TRI_CASS_OS_CHAPFOLD_MAC_X64_URL,
   TRI_CASS_OS_CHAPFOLD_NAME,
   TRI_CASS_OS_CHAPFOLD_RELEASE_PAGE,
   TRI_CASS_OS_CHAPFOLD_REPO_URL,
   TRI_CASS_OS_CHAPFOLD_VERSION,
+  TRI_CASS_OS_CHAPFOLD_WINDOWS_PORTABLE_URL,
   TRI_CASS_OS_CHAPFOLD_WINDOWS_URL,
   TRI_CASS_AI_RELEASE_PAGE,
   TRI_CASS_AI_VERSION,
@@ -266,10 +268,16 @@ export default function DownloadPage() {
           </p>
           <div className="cta-row" style={{ marginTop: "0.85rem" }}>
             <a className="btn" href={TRI_CASS_OS_CHAPFOLD_WINDOWS_URL}>
-              Download Windows (.exe)
+              Download Windows setup (.exe)
             </a>
-            <a className="btn" href={TRI_CASS_OS_CHAPFOLD_MAC_URL}>
+            <a className="btn btn-ghost" href={TRI_CASS_OS_CHAPFOLD_WINDOWS_PORTABLE_URL}>
+              Windows portable (.exe)
+            </a>
+            <a className="btn" href={TRI_CASS_OS_CHAPFOLD_MAC_ARM64_URL}>
               Download Mac Apple Silicon (.dmg)
+            </a>
+            <a className="btn btn-ghost" href={TRI_CASS_OS_CHAPFOLD_MAC_X64_URL}>
+              Download Mac Intel (.dmg)
             </a>
             <a className="btn btn-ghost" href={TRI_CASS_OS_CHAPFOLD_RELEASE_PAGE}>
               Release notes

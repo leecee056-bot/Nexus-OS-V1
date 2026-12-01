@@ -219,11 +219,20 @@ export const TRI_CASS_OS_CHAPFOLD_RELEASES_LATEST =
 const TRI_CASS_OS_CHAPFOLD_DL =
   "https://github.com/leecee056-bot/Tri-Cass-Ai-Chapfold-merger/releases/download/v0.2.0";
 
-/** Windows x64 NSIS installer — placeholder until merger release assets exist. */
-export const TRI_CASS_OS_CHAPFOLD_WINDOWS_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-AI-0.2.0-win-x64.exe`;
+/** Windows x64 NSIS setup — placeholder until merger release assets exist. */
+export const TRI_CASS_OS_CHAPFOLD_WINDOWS_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-OS-Chapfold-0.2.0-win-x64-setup.exe`;
+
+/** Windows x64 portable — placeholder until merger release assets exist. */
+export const TRI_CASS_OS_CHAPFOLD_WINDOWS_PORTABLE_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-OS-Chapfold-0.2.0-win-x64-portable.exe`;
 
 /** macOS Apple Silicon .dmg — placeholder until merger release assets exist. */
-export const TRI_CASS_OS_CHAPFOLD_MAC_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-AI-0.2.0-mac-arm64.dmg`;
+export const TRI_CASS_OS_CHAPFOLD_MAC_ARM64_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-OS-Chapfold-0.2.0-mac-arm64.dmg`;
+
+/** macOS Intel .dmg — placeholder until merger release assets exist. */
+export const TRI_CASS_OS_CHAPFOLD_MAC_X64_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-OS-Chapfold-0.2.0-mac-x64.dmg`;
+
+/** @deprecated Prefer TRI_CASS_OS_CHAPFOLD_MAC_ARM64_URL */
+export const TRI_CASS_OS_CHAPFOLD_MAC_URL = TRI_CASS_OS_CHAPFOLD_MAC_ARM64_URL;
 
 /**
  * Tri Cass AI — standalone local coder (separate from Desk).
