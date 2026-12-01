@@ -22,6 +22,12 @@ import {
   DESK_RELEASES_LATEST,
   DESK_REPO_URL,
   DESK_VERSION,
+  TRI_CASS_OS_CHAPFOLD_MAC_URL,
+  TRI_CASS_OS_CHAPFOLD_NAME,
+  TRI_CASS_OS_CHAPFOLD_RELEASE_PAGE,
+  TRI_CASS_OS_CHAPFOLD_REPO_URL,
+  TRI_CASS_OS_CHAPFOLD_VERSION,
+  TRI_CASS_OS_CHAPFOLD_WINDOWS_URL,
   TRI_CASS_AI_RELEASE_PAGE,
   TRI_CASS_AI_VERSION,
   TRI_CASS_AI_WINDOWS_PORTABLE_SIZE_LABEL,
@@ -69,6 +75,7 @@ export default function DownloadPage() {
           <a href="#pocket">Pocket ESP32</a>
           <a href="#cardputer">Cardputer ADV</a>
           <a href="#knowledge-packs">Knowledge packs</a>
+          <a href="#tri-cass-os-chapfold">Tri Cass OS powered with Chapfold</a>
           <a href="#tri-cass-ai">Tri Cass AI</a>
           <a href="#companion">Companion app</a>
           <a href="#desk">Tri-Cass Desk</a>
@@ -235,6 +242,43 @@ export default function DownloadPage() {
             </div>
           </div>
         ))}
+
+        <div
+          className="panel"
+          id="tri-cass-os-chapfold"
+          style={{ marginTop: "1.5rem" }}
+        >
+          <h3>
+            {TRI_CASS_OS_CHAPFOLD_NAME} (v{TRI_CASS_OS_CHAPFOLD_VERSION})
+          </h3>
+          <p>
+            <strong>{TRI_CASS_OS_CHAPFOLD_NAME}</strong> is the Tri Cass AI
+            desktop app with Chapfold&apos;s in-app preview and editor built in —
+            generate a site in chat, see it beside the conversation, and edit
+            sections without leaving the app. Needs{" "}
+            <a href="https://ollama.com/download">Ollama</a> on the same machine.
+            Windows and macOS installers come from{" "}
+            <a href={TRI_CASS_OS_CHAPFOLD_REPO_URL}>
+              Tri-Cass-Ai-Chapfold-merger
+            </a>
+            ; asset URLs below are ready for the first published{" "}
+            <code className="mono">v{TRI_CASS_OS_CHAPFOLD_VERSION}</code> release.
+          </p>
+          <div className="cta-row" style={{ marginTop: "0.85rem" }}>
+            <a className="btn" href={TRI_CASS_OS_CHAPFOLD_WINDOWS_URL}>
+              Download Windows (.exe)
+            </a>
+            <a className="btn" href={TRI_CASS_OS_CHAPFOLD_MAC_URL}>
+              Download Mac Apple Silicon (.dmg)
+            </a>
+            <a className="btn btn-ghost" href={TRI_CASS_OS_CHAPFOLD_RELEASE_PAGE}>
+              Release notes
+            </a>
+            <a className="btn btn-quiet" href={TRI_CASS_OS_CHAPFOLD_REPO_URL}>
+              Source on GitHub
+            </a>
+          </div>
+        </div>
 
         <div className="panel" id="tri-cass-ai" style={{ marginTop: "1.5rem" }}>
           <h3>

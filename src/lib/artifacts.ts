@@ -107,7 +107,7 @@ export const CARDPUTER_ARTIFACTS = [
 ] as const;
 
 export const BUILD_NOTE =
-  "Choose a build: PC USB or Raspberry Pi microSD (release v1.0.3 — Tri-Cass hub + Pocket Agent + Knowledge Vault), Tri Cass AI v0.1.4 (Windows x64 portable — local chat that builds websites/apps on disk), Tri-Cass Desk v0.4.0 (Windows x64/ia32, Linux x64, Pi arm64, Android APK — offline Ollama chat + coding Agents), Companion apps (Windows / Mac / Android / web), Tri-Cass Pocket / Cardputer ADV, or the Companion USB kit. Disk images unpack from .xz and flash with Etcher; Pocket/Cardputer use PlatformIO. Full walkthrough on the Setup page.";
+  "Choose a build: PC USB or Raspberry Pi microSD (release v1.0.3 — Tri-Cass hub + Pocket Agent + Knowledge Vault), Tri Cass OS powered with Chapfold (Windows + Mac — in-app preview/editor), Tri Cass AI v0.1.4 (Windows x64 portable — local chat that builds websites/apps on disk), Tri-Cass Desk v0.4.0 (Windows x64/ia32, Linux x64, Pi arm64, Android APK — offline Ollama chat + coding Agents), Companion apps (Windows / Mac / Android / web), Tri-Cass Pocket / Cardputer ADV, or the Companion USB kit. Disk images unpack from .xz and flash with Etcher; Pocket/Cardputer use PlatformIO. Full walkthrough on the Setup page.";
 
 /**
  * Companion app — Chat/Vault/Packs with local AI (not the bootable OS).
@@ -195,6 +195,35 @@ export const DESK_LINUX_ARM64_APPIMAGE_URL = `${DESK_DL}/Tri-Cass-Desk-0.4.0-lin
 export const DESK_ANDROID_APK_URL = `${DESK_DL}/Tri-Cass-Desk-0.4.0-android.apk`;
 
 export const DESK_REPO_URL = "https://github.com/leecee056-bot/Tri-Cass-Desk";
+
+/**
+ * Tri Cass OS powered with Chapfold — merger desktop app
+ * (leecee056-bot/Tri-Cass-Ai-Chapfold-merger).
+ * Placeholder release asset URLs until packaging publishes a GitHub release;
+ * bump tag/filenames only after matching assets exist.
+ */
+export const TRI_CASS_OS_CHAPFOLD_NAME =
+  "Tri Cass OS powered with Chapfold";
+
+export const TRI_CASS_OS_CHAPFOLD_VERSION = "0.2.0";
+
+export const TRI_CASS_OS_CHAPFOLD_REPO_URL =
+  "https://github.com/leecee056-bot/Tri-Cass-Ai-Chapfold-merger";
+
+export const TRI_CASS_OS_CHAPFOLD_RELEASE_PAGE =
+  "https://github.com/leecee056-bot/Tri-Cass-Ai-Chapfold-merger/releases/tag/v0.2.0";
+
+export const TRI_CASS_OS_CHAPFOLD_RELEASES_LATEST =
+  "https://github.com/leecee056-bot/Tri-Cass-Ai-Chapfold-merger/releases/latest";
+
+const TRI_CASS_OS_CHAPFOLD_DL =
+  "https://github.com/leecee056-bot/Tri-Cass-Ai-Chapfold-merger/releases/download/v0.2.0";
+
+/** Windows x64 NSIS installer — placeholder until merger release assets exist. */
+export const TRI_CASS_OS_CHAPFOLD_WINDOWS_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-AI-0.2.0-win-x64.exe`;
+
+/** macOS Apple Silicon .dmg — placeholder until merger release assets exist. */
+export const TRI_CASS_OS_CHAPFOLD_MAC_URL = `${TRI_CASS_OS_CHAPFOLD_DL}/Tri-Cass-AI-0.2.0-mac-arm64.dmg`;
 
 /**
  * Tri Cass AI — standalone local coder (separate from Desk).
